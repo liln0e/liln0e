@@ -48,9 +48,9 @@ When I'm not building robots, I'm probably playing video games 🎮 or modding c
 ### 🛠️ Tools I've worked with
 
 <p align="center">
-  <code>C/C++ (Arduino)</code> · <code>Python</code> · <code>ESP32</code> · <code>KiCad</code> · <code>Fusion 360</code> · <code>URDF</code> · <code>ROS 2</code> · <code>Docker</code> · <code>Git</code> · <code>GitHub Actions</code> · <code>Markdown</code>
+  <code>C/C++ (Arduino)</code> · <code>Python</code> · <code>ESP32</code> · <code>KiCad</code> · <code>Fusion 360</code> · <code>URDF</code> · <code>ROS 2</code> · <code>Docker</code> · <code>Git</code> · <code>GitHub Actions</code>
   <br>
-  <code>Linux</code> · <code>Windows</code> · <code>PowerShell</code> · <code>BIOS / UEFI</code> · <code>BitLocker &amp; TPM</code>
+  <code>HTML &amp; CSS</code> · <code>Markdown</code> · <code>Linux</code> · <code>Windows</code> · <code>PowerShell</code> · <code>BIOS / UEFI</code> · <code>BitLocker &amp; TPM</code>
 </p>
 
 ### 📜 Courses
@@ -62,6 +62,15 @@ When I'm not building robots, I'm probably playing video games 🎮 or modding c
 ### 🌍 Languages
 
 <p align="center">Spanish (native) · English (C1, <a href="https://cert.efset.org/tvrnSv">EF SET</a> 2023)</p>
+
+### 🌐 Find me elsewhere
+
+<p align="center">
+  <a href="https://spacehey.com/lilnoe"><img src="https://img.shields.io/badge/SpaceHey-lilnoe-9d4edd?style=for-the-badge" alt="SpaceHey: lilnoe"></a>
+  <a href="https://steamcommunity.com/id/liln0e/"><img src="https://img.shields.io/badge/Steam-liln0e-ff7ab6?style=for-the-badge&logo=steam&logoColor=white" alt="Steam: liln0e"></a>
+</p>
+
+<p align="center"><sub>I styled my SpaceHey profile with my own HTML and CSS, and made it work on both desktop and mobile.</sub></p>
 
 <p align="center">
   <img src="assets/footer.svg" alt="" width="100%">

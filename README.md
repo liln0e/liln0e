@@ -29,9 +29,10 @@ When I'm not building robots, I'm probably playing video games 🎮 or modding a
   <a href="https://github.com/liln0e/Ctrl-Alt-Destroy"><img src="assets/cards/ctrl_alt_destroy.png" alt="Ctrl+Alt+Destroy: Sumo battlebot built as a team of three" width="410"></a>
   <a href="https://github.com/liln0e/Pendulo_Invertido"><img src="assets/cards/pendulo_invertido.png" alt="Inverted Pendulum: Two-wheeled self-balancing robot" width="410"></a>
   <a href="https://github.com/liln0e/Cajineitor-3000"><img src="assets/cards/cajineitor_3000.png" alt="Cajineitor 3000: 6-DOF warehouse robot arm (kinematics)" width="410"></a>
+  <a href="https://github.com/liln0e/steam-sort-names"><img src="assets/cards/steam_sort_names.png" alt="steam-sort-names: Keeps every Steam saga together and in order" width="410"></a>
 </p>
 
-<p align="center"><sub>Project docs are in Spanish</sub></p>
+<p align="center"><sub>Robotics project docs are in Spanish</sub></p>
 
 ---
 

@@ -52,7 +52,7 @@ When I'm not building robots, I'm probably playing video games 🎮 or modding c
   <a href="https://steamcommunity.com/id/liln0e/"><img src="assets/cards/steam_profile.png" alt="Steam profile: Junji Ito-themed profile with achievement art" width="410"></a>
 </p>
 
-<p align="center"><sub>My small corner of web design: I lay these out myself, following the same aesthetic. SpaceHey is a MySpace revival (or, as I like to call MySpace, GitHub for emos), and my page there is hand-written HTML and CSS that works on desktop and mobile.</sub></p>
+<p align="center"><sub>My small corner of web design: I lay these out myself, following the same aesthetic.<br>SpaceHey is a MySpace revival (or, as I like to call MySpace, GitHub for emos), and my page there is hand-written HTML and CSS that works on desktop and mobile.</sub></p>
 
 ---
 
@@ -73,12 +73,6 @@ When I'm not building robots, I'm probably playing video games 🎮 or modding c
 ### 🌍 Languages
 
 <p align="center">Spanish (native) · English (C1, <a href="https://cert.efset.org/tvrnSv">EF SET</a> 2023)</p>
-
-### 🌐 Find me elsewhere
-
-<p align="center">
-  <a href="https://www.instagram.com/jodidaparanoia/"><img src="https://img.shields.io/badge/Instagram-jodidaparanoia-c77dff?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram: jodidaparanoia"></a>
-</p>
 
 <p align="center">
   <img src="assets/footer.svg" alt="" width="100%">

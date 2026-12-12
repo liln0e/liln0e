@@ -1,0 +1,45 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="liln0e · Robotics Engineering student at USC" width="100%">
+</p>
+
+### Hi, I'm liln0e 👾
+
+I'm studying **Robotics Engineering** at the University of Santiago de Compostela (USC).
+
+The part of robotics I like most is **social robotics**: robots that are made to work and talk with people, not just next to them.
+
+In team projects I don't stick to a single role. Depending on what we need, I've soldered and wired the robot, written its code, kept the team organised and put together the documentation. I usually swap roles with my teammates as the project moves forward.
+
+I'm comfortable on both **Linux and Windows**, and I like getting my hands dirty with computers: updating BIOS and firmware, sorting out UEFI, Secure Boot and BitLocker issues, drivers and clean installs. I do it on my own PCs and whenever someone around me needs a hand.
+
+When I'm not building robots, I'm probably playing video games 🎮 or modding a console.
+
+---
+
+### 🤖 Projects
+
+<p align="center">
+  <a href="https://github.com/liln0e/Ctrl-Alt-Destroy"><img src="assets/cards/ctrl_alt_destroy.png" alt="Ctrl+Alt+Destroy: Sumo battlebot built as a team of three" width="410"></a>
+  <a href="https://github.com/liln0e/Pendulo_Invertido"><img src="assets/cards/pendulo_invertido.png" alt="Inverted Pendulum: Two-wheeled self-balancing robot" width="410"></a>
+  <a href="https://github.com/liln0e/Cajineitor-3000"><img src="assets/cards/cajineitor_3000.png" alt="Cajineitor 3000: 6-DOF warehouse robot arm (kinematics)" width="410"></a>
+</p>
+
+<p align="center"><sub>Project docs are in Spanish</sub></p>
+
+---
+
+### 🛠️ Tools I've worked with
+
+<p align="center">
+  <code>C/C++ (Arduino)</code> · <code>Python</code> · <code>ESP32</code> · <code>KiCad</code> · <code>Fusion 360</code> · <code>Blender</code> · <code>URDF</code> · <code>Git</code> · <code>Markdown / Jekyll</code>
+  <br>
+  <code>Linux</code> · <code>Windows</code> · <code>PowerShell</code> · <code>BIOS / UEFI</code> · <code>BitLocker &amp; TPM</code>
+</p>
+
+### 🌍 Languages
+
+<p align="center">Spanish (native) · English</p>
+
+<p align="center">
+  <img src="assets/footer.svg" alt="" width="100%">
+</p>

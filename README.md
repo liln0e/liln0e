@@ -18,8 +18,17 @@ When I'm not building robots, I'm probably playing video games 🎮 or modding c
 
 ### 🌱 Currently
 
-- 📚 Finishing my degree: final stretch of exams and assignments.
+- 📚 Studying this year's courses: machine learning, intelligent agents, industrial robotics, control theory and multi-robot systems, among others. Next come mobile, aerial and service robotics and computer vision, then an internship and my bachelor's thesis.
+- 🧩 Improving [steam-sort-names](https://github.com/liln0e/steam-sort-names), my own rules for keeping every Steam saga together and in order. It works as an agent skill for Claude, ChatGPT, Gemini, Copilot or Cursor, and since v0.3.0 its CLI can also write all the names into Steam in one go and order the wishlist the same way.
 - 🎮 Slowly working on a fan translation of some Japanese PS Vita games, to share as xdelta patches with install guides. It's still early days, but if it works out, Switch games are next.
+
+---
+
+### 🎓 My degree
+
+<p align="center">
+  <img src="assets/degree.png" alt="Degree map: Robotics, AI and perception, control and automation, electronics and embedded systems, and foundations, with each subject marked as passed, this year or coming up" width="100%">
+</p>
 
 ---
 
@@ -39,7 +48,7 @@ When I'm not building robots, I'm probably playing video games 🎮 or modding c
 ### 🛠️ Tools I've worked with
 
 <p align="center">
-  <code>C/C++ (Arduino)</code> · <code>Python</code> · <code>ESP32</code> · <code>KiCad</code> · <code>Fusion 360</code> · <code>Blender</code> · <code>URDF</code> · <code>Git</code> · <code>Markdown / Jekyll</code>
+  <code>C/C++ (Arduino)</code> · <code>Python</code> · <code>ESP32</code> · <code>KiCad</code> · <code>Fusion 360</code> · <code>Blender</code> · <code>URDF</code> · <code>ROS 2</code> · <code>Docker</code> · <code>Git</code> · <code>GitHub Actions</code> · <code>Markdown / Jekyll</code>
   <br>
   <code>Linux</code> · <code>Windows</code> · <code>PowerShell</code> · <code>BIOS / UEFI</code> · <code>BitLocker &amp; TPM</code>
 </p>

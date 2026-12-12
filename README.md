@@ -48,7 +48,7 @@ When I'm not building robots, I'm probably playing video games 🎮 or modding c
 ### 🛠️ Tools I've worked with
 
 <p align="center">
-  <code>C/C++ (Arduino)</code> · <code>Python</code> · <code>ESP32</code> · <code>KiCad</code> · <code>Fusion 360</code> · <code>Blender</code> · <code>URDF</code> · <code>ROS 2</code> · <code>Docker</code> · <code>Git</code> · <code>GitHub Actions</code> · <code>Markdown / Jekyll</code>
+  <code>C/C++ (Arduino)</code> · <code>Python</code> · <code>ESP32</code> · <code>KiCad</code> · <code>Fusion 360</code> · <code>URDF</code> · <code>ROS 2</code> · <code>Docker</code> · <code>Git</code> · <code>GitHub Actions</code> · <code>Markdown</code>
   <br>
   <code>Linux</code> · <code>Windows</code> · <code>PowerShell</code> · <code>BIOS / UEFI</code> · <code>BitLocker &amp; TPM</code>
 </p>

@@ -16,6 +16,13 @@ When I'm not building robots, I'm probably playing video games 🎮 or modding a
 
 ---
 
+### 🌱 Currently
+
+- 📚 Finishing my degree: final stretch of exams and assignments.
+- 🎮 Slowly working on a fan translation of some Japanese PS Vita games, to share as xdelta patches with install guides. It's still early days, but if it works out, Switch games are next.
+
+---
+
 ### 🤖 Projects
 
 <p align="center">

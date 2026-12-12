@@ -53,9 +53,15 @@ When I'm not building robots, I'm probably playing video games 🎮 or modding c
   <code>Linux</code> · <code>Windows</code> · <code>PowerShell</code> · <code>BIOS / UEFI</code> · <code>BitLocker &amp; TPM</code>
 </p>
 
+### 📜 Courses
+
+- ✍️ **Scientific writing** · USC Language Service, 2026 (25 h)
+- 🎤 **Effective digital presentations** · USC Language Service, 2026 (25 h)
+- 🌿 **Intro to Git and GitHub** workshop · CIXUG Free Software Office, at EPSE, 2023 (4 h)
+
 ### 🌍 Languages
 
-<p align="center">Spanish (native) · English</p>
+<p align="center">Spanish (native) · English (C1, <a href="https://www.efset.org/">EF SET</a> 2023)</p>
 
 <p align="center">
   <img src="assets/footer.svg" alt="" width="100%">

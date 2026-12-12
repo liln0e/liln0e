@@ -8,7 +8,7 @@ I'm studying **Robotics Engineering** at the University of Santiago de Compostel
 
 The part of robotics I like most is **social robotics**: robots that are made to work and talk with people, not just next to them.
 
-In team projects I don't stick to a single role. Depending on what we need, I've soldered and wired the robot, written its code, kept the team organised and put together the documentation. I usually swap roles with my teammates as the project moves forward.
+In team projects I don't stick to a single role. Depending on what we need, I've soldered and wired robots, written its code, kept the team organised and put together the documentation. I usually swap roles with my teammates as the project moves forward.
 
 I'm comfortable on both **Linux and Windows**, and I like getting my hands dirty with computers: updating BIOS and firmware, sorting out UEFI, Secure Boot and BitLocker issues, drivers and clean installs. I do it on my own PCs and whenever someone around me needs a hand.
 

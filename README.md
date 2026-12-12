@@ -48,11 +48,11 @@ When I'm not building robots, I'm probably playing video games 🎮 or modding c
 ### 🎨 Profiles I designed
 
 <p align="center">
-  <a href="https://spacehey.com/lilnoe"><img src="assets/cards/spacehey.png" alt="SpaceHey profile: old-school social page with my own HTML and CSS layout" width="410"></a>
-  <a href="https://steamcommunity.com/id/liln0e/"><img src="assets/cards/steam_profile.png" alt="Steam profile: Uzumaki-themed profile with achievement art" width="410"></a>
+  <a href="https://spacehey.com/lilnoe"><img src="assets/cards/spacehey.png" alt="SpaceHey profile: MySpace-style page decorated around Griffith from Berserk, with my own HTML and CSS layout" width="410"></a>
+  <a href="https://steamcommunity.com/id/liln0e/"><img src="assets/cards/steam_profile.png" alt="Steam profile: Junji Ito-themed profile with achievement art" width="410"></a>
 </p>
 
-<p align="center"><sub>My small corner of web design: I lay these out myself, following the same aesthetic, and the SpaceHey one is hand-written HTML and CSS that works on desktop and mobile.</sub></p>
+<p align="center"><sub>My small corner of web design: I lay these out myself, following the same aesthetic. SpaceHey is a MySpace revival (or, as I like to call MySpace, GitHub for emos), and my page there is hand-written HTML and CSS that works on desktop and mobile.</sub></p>
 
 ---
 
@@ -77,8 +77,6 @@ When I'm not building robots, I'm probably playing video games 🎮 or modding c
 ### 🌐 Find me elsewhere
 
 <p align="center">
-  <a href="https://spacehey.com/lilnoe"><img src="https://img.shields.io/badge/SpaceHey-lilnoe-9d4edd?style=for-the-badge" alt="SpaceHey: lilnoe"></a>
-  <a href="https://steamcommunity.com/id/liln0e/"><img src="https://img.shields.io/badge/Steam-liln0e-ff7ab6?style=for-the-badge&logo=steam&logoColor=white" alt="Steam: liln0e"></a>
   <a href="https://www.instagram.com/jodidaparanoia/"><img src="https://img.shields.io/badge/Instagram-jodidaparanoia-c77dff?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram: jodidaparanoia"></a>
 </p>
 

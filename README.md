@@ -68,6 +68,7 @@ When I'm not building robots, I'm probably playing video games 🎮 or modding c
 <p align="center">
   <a href="https://spacehey.com/lilnoe"><img src="https://img.shields.io/badge/SpaceHey-lilnoe-9d4edd?style=for-the-badge" alt="SpaceHey: lilnoe"></a>
   <a href="https://steamcommunity.com/id/liln0e/"><img src="https://img.shields.io/badge/Steam-liln0e-ff7ab6?style=for-the-badge&logo=steam&logoColor=white" alt="Steam: liln0e"></a>
+  <a href="https://www.instagram.com/jodidaparanoia/"><img src="https://img.shields.io/badge/Instagram-jodidaparanoia-c77dff?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram: jodidaparanoia"></a>
 </p>
 
 <p align="center"><sub>I styled my SpaceHey profile with my own HTML and CSS, and made it work on both desktop and mobile.</sub></p>

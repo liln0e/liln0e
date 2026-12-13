@@ -27,7 +27,7 @@ When I'm not building robots, I'm probably playing video games 🎮 or modding c
 ### 🎓 My degree
 
 <p align="center">
-  <img src="assets/degree.png" alt="Degree map: Robotics, AI and perception, control and automation, electronics and embedded systems, and foundations, with each subject marked as passed, this year or coming up" width="100%">
+  <img src="assets/degree.png?v=2" alt="Degree map: Robotics, AI and perception, control and automation, electronics and embedded systems, and foundations, with each subject marked as passed, this year or coming up" width="100%">
 </p>
 
 ---

@@ -52,7 +52,7 @@ When I'm not building robots, I'm probably playing video games 🎮 or modding c
   <a href="https://steamcommunity.com/id/liln0e/"><img src="assets/cards/steam_profile.png" alt="Steam profile: Junji Ito-themed profile with achievement art" width="410"></a>
 </p>
 
-<p align="center"><sub>My small corner of web design: I lay these out myself, following the same aesthetic.<br>SpaceHey is a MySpace revival (or, as I like to call MySpace, GitHub for emos), and my page there is hand-written HTML and CSS that works on desktop and mobile.</sub></p>
+<p align="center"><sub>My small corner of web design: I lay these out myself, following the same aesthetic.<br>SpaceHey is a MySpace revival (or, as I like to call MySpace, GitHub for emos), and my page there is hand-written HTML and CSS that works on desktop and mobile. <a href="https://gist.github.com/liln0e/a8795f5e3f476658590276e50197f8c9">The code is free to use</a>.</sub></p>
 
 ---
 

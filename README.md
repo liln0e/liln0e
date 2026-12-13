@@ -35,10 +35,10 @@ When I'm not building robots, I'm probably playing video games 🎮 or modding c
 ### 🤖 Projects
 
 <p align="center">
-  <a href="https://github.com/liln0e/Ctrl-Alt-Destroy"><img src="assets/cards/ctrl_alt_destroy.png" alt="Ctrl+Alt+Destroy: Sumo battlebot built as a team of three" width="410"></a>
-  <a href="https://github.com/liln0e/Pendulo_Invertido"><img src="assets/cards/pendulo_invertido.png" alt="Inverted Pendulum: Two-wheeled self-balancing robot" width="410"></a>
-  <a href="https://github.com/liln0e/Cajineitor-3000"><img src="assets/cards/cajineitor_3000.png" alt="Cajineitor 3000: 6-DOF warehouse robot arm (kinematics)" width="410"></a>
-  <a href="https://github.com/liln0e/steam-sort-names"><img src="assets/cards/steam_sort_names.png" alt="steam-sort-names: Keeps every Steam saga together and in order" width="410"></a>
+  <a href="https://github.com/liln0e/Ctrl-Alt-Destroy"><img src="assets/cards/ctrl_alt_destroy.png?v=2" alt="Ctrl+Alt+Destroy: Sumo battlebot built as a team of three" width="410"></a>
+  <a href="https://github.com/liln0e/Pendulo_Invertido"><img src="assets/cards/pendulo_invertido.png?v=2" alt="Inverted Pendulum: Two-wheeled self-balancing robot" width="410"></a>
+  <a href="https://github.com/liln0e/Cajineitor-3000"><img src="assets/cards/cajineitor_3000.png?v=2" alt="Cajineitor 3000: 6-DOF warehouse robot arm (kinematics)" width="410"></a>
+  <a href="https://github.com/liln0e/steam-sort-names"><img src="assets/cards/steam_sort_names.png?v=2" alt="steam-sort-names: Keeps every Steam saga together and in order" width="410"></a>
 </p>
 
 ---
@@ -46,8 +46,8 @@ When I'm not building robots, I'm probably playing video games 🎮 or modding c
 ### 🎨 Profiles I designed
 
 <p align="center">
-  <a href="https://spacehey.com/lilnoe"><img src="assets/cards/spacehey.png" alt="SpaceHey profile: MySpace-style page decorated around Griffith from Berserk, with my own HTML and CSS layout" width="410"></a>
-  <a href="https://steamcommunity.com/id/liln0e/"><img src="assets/cards/steam_profile.png" alt="Steam profile: Junji Ito-themed profile with achievement art" width="410"></a>
+  <a href="https://spacehey.com/lilnoe"><img src="assets/cards/spacehey.png?v=2" alt="SpaceHey profile: MySpace-style page decorated around Griffith from Berserk, with my own HTML and CSS layout" width="410"></a>
+  <a href="https://steamcommunity.com/id/liln0e/"><img src="assets/cards/steam_profile.png?v=2" alt="Steam profile: Junji Ito-themed profile with achievement art" width="410"></a>
 </p>
 
 <p align="center">My small corner of web design: I lay these out myself, following the same aesthetic.<br>SpaceHey is a MySpace revival, and my page there is hand-written HTML and CSS for desktop and mobile. <a href="https://gist.github.com/liln0e/a8795f5e3f476658590276e50197f8c9">The code is free to use</a>.</p>

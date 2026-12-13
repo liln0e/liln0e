@@ -41,8 +41,6 @@ When I'm not building robots, I'm probably playing video games 🎮 or modding c
   <a href="https://github.com/liln0e/steam-sort-names"><img src="assets/cards/steam_sort_names.png" alt="steam-sort-names: Keeps every Steam saga together and in order" width="410"></a>
 </p>
 
-<p align="center"><sub>Robotics project docs are in Spanish</sub></p>
-
 ---
 
 ### 🎨 Profiles I designed

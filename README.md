@@ -4,11 +4,11 @@
 
 ### Hi, I'm Noelia 👾
 
-I'm studying **Robotics Engineering** at the University of Santiago de Compostela (USC).
+I'm studying **Robotics Engineering** at the University of Santiago de Compostela (USC), on the Lugo campus.
 
 The part of robotics I like most is **social robotics**: robots that are made to work and talk with people, not just next to them.
 
-In team projects I don't stick to a single role. Depending on what we need, I've soldered and wired robots, written its code, kept the team organised and put together the documentation. I usually swap roles with my teammates as the project moves forward.
+In team projects I don't stick to a single role. Depending on what we need, I've soldered and wired robots, written their code, kept the team organised and put together the documentation. I usually swap roles with my teammates as the project moves forward.
 
 I'm comfortable on both **Linux and Windows**, and I like getting my hands dirty with computers: updating BIOS and firmware, sorting out UEFI, Secure Boot and BitLocker issues, drivers and clean installs. I do it on my own PCs and whenever someone around me needs a hand.
 
@@ -19,8 +19,8 @@ When I'm not building robots, I'm probably playing video games 🎮 or modding c
 ### 🌱 Currently
 
 - 📚 Studying this year's courses: machine learning, intelligent agents, industrial robotics, control theory and multi-robot systems, among others. Next come mobile, aerial and service robotics and computer vision, then an internship and my bachelor's thesis.
-- 🧩 Improving [steam-sort-names](https://github.com/liln0e/steam-sort-names), my own rules for keeping every Steam saga together and in order. It works as an agent skill for Claude, ChatGPT, Gemini, Copilot or Cursor, and since v0.3.0 its CLI can also write all the names into Steam in one go and order the wishlist the same way.
-- 🎮 Slowly working on a fan translation of some Japanese PS Vita games, to share as xdelta patches with install guides. It's still early days, but if it works out, Switch games are next.
+- 🧩 Improving [steam-sort-names](https://github.com/liln0e/steam-sort-names), my own rules for keeping every Steam saga together and in order. It works as an agent skill for Claude, ChatGPT, Codex, Gemini, Copilot or Cursor, and since v0.3.0 its CLI can also write all the names into Steam in one go and order the wishlist the same way.
+- 🦇 Translating the Japanese PS Vita *Diabolik Lovers* games into Spanish as a fan project: [diabolik-lovers-vita-es](https://github.com/liln0e/diabolik-lovers-vita-es). The first game is out as a public pre-release, shared as xdelta patches with install guides. Most of the text is translated with AI (Claude); I direct it, translate and review part of it, redo the in-game images with text (with some AI help), test it in an emulator and publish the releases.
 
 ---
 

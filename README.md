@@ -12,7 +12,7 @@ In team projects I don't stick to a single role. Depending on what we need, I've
 
 I'm comfortable on both **Linux and Windows**, and I like getting my hands dirty with computers: updating BIOS and firmware, sorting out UEFI, Secure Boot and BitLocker issues, drivers and clean installs. I do it on my own PCs and whenever someone around me needs a hand.
 
-When I'm not building robots, I'm probably playing video games 🎮 or modding consoles 🕹️
+When I'm not building robots, I'm probably playing video games 🎮, modding consoles 🕹️ or fan-translating games into Spanish 🦇.
 
 ---
 
@@ -61,6 +61,8 @@ When I'm not building robots, I'm probably playing video games 🎮 or modding c
   <code>C/C++ (Arduino)</code> · <code>Python</code> · <code>ESP32</code> · <code>KiCad</code> · <code>Fusion 360</code> · <code>URDF</code> · <code>ROS 2</code> · <code>Docker</code> · <code>Git</code> · <code>GitHub Actions</code>
   <br>
   <code>HTML &amp; CSS</code> · <code>Markdown</code> · <code>Linux</code> · <code>Windows</code> · <code>PowerShell</code> · <code>BIOS / UEFI</code> · <code>BitLocker &amp; TPM</code>
+  <br>
+  <code>Claude Code</code> · <code>Vita3K</code> · <code>xdelta</code> · <code>CPK tools</code>
 </p>
 
 ### 📜 Courses

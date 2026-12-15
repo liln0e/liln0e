@@ -39,6 +39,7 @@ When I'm not building robots, I'm probably playing video games 🎮 or modding c
   <a href="https://github.com/liln0e/Pendulo_Invertido"><img src="assets/cards/pendulo_invertido.png?v=3" alt="Inverted Pendulum: Two-wheeled self-balancing robot" width="410"></a>
   <a href="https://github.com/liln0e/Cajineitor-3000"><img src="assets/cards/cajineitor_3000.png?v=3" alt="Cajineitor 3000: 6-DOF warehouse robot arm (kinematics)" width="410"></a>
   <a href="https://github.com/liln0e/steam-sort-names"><img src="assets/cards/steam_sort_names.png?v=4" alt="steam-sort-names: Keeps every Steam saga together and in order" width="410"></a>
+  <a href="https://github.com/liln0e/diabolik-lovers-vita-es"><img src="assets/cards/diabolik_lovers.png?v=1" alt="Diabolik Lovers ES: fan translation of the PS Vita games into Spanish" width="410"></a>
 </p>
 
 ---

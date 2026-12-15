@@ -51,7 +51,7 @@ When I'm not building robots, I'm probably playing video games 🎮, modding con
   <a href="https://steamcommunity.com/id/liln0e/"><img src="assets/cards/steam_profile.png?v=3" alt="Steam profile: Junji Ito-themed profile with achievement art" width="410"></a>
 </p>
 
-<p align="center">My small corner of web design: I lay these out myself, following the same aesthetic.<br>SpaceHey is a MySpace revival, and my page there is hand-written HTML and CSS for desktop and mobile. <a href="https://gist.github.com/liln0e/a8795f5e3f476658590276e50197f8c9">The code is free to use</a>, and <a href="https://gist.github.com/liln0e/00025ef50c6ceb60eee3596f74d21c39">Falcon</a> brings the same look to AO3.</p>
+<p align="center">My small corner of web design: I lay these out myself, following the same aesthetic.<br>SpaceHey is a MySpace revival, and my page there is hand-written HTML and CSS for desktop and mobile. <a href="https://gist.github.com/liln0e/a8795f5e3f476658590276e50197f8c9">The code is free to use</a> <sub>(also as an <a href="https://gist.github.com/liln0e/00025ef50c6ceb60eee3596f74d21c39">AO3 skin</a>)</sub>.</p>
 
 ---
 

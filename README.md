@@ -58,11 +58,11 @@ When I'm not building robots, I'm probably playing video games 🎮, modding con
 ### 🛠️ Tools I've worked with
 
 <p align="center">
-  <code>C/C++ (Arduino)</code> · <code>Python</code> · <code>ESP32</code> · <code>KiCad</code> · <code>Fusion 360</code> · <code>URDF</code> · <code>ROS 2</code> · <code>Docker</code> · <code>Git</code> · <code>GitHub Actions</code>
+  <code>C/C++&nbsp;(Arduino)</code> · <code>Python</code> · <code>ESP32</code> · <code>KiCad</code> · <code>Fusion&nbsp;360</code> · <code>URDF</code> · <code>ROS&nbsp;2</code> · <code>Docker</code> · <code>Git</code> · <code>GitHub&nbsp;Actions</code>
   <br>
-  <code>HTML &amp; CSS</code> · <code>Markdown</code> · <code>Linux</code> · <code>Windows</code> · <code>PowerShell</code> · <code>BIOS / UEFI</code> · <code>BitLocker &amp; TPM</code>
+  <code>HTML&nbsp;&amp;&nbsp;CSS</code> · <code>Markdown</code> · <code>Linux</code> · <code>Windows</code> · <code>PowerShell</code> · <code>BIOS&nbsp;/&nbsp;UEFI</code> · <code>BitLocker&nbsp;&amp;&nbsp;TPM</code>
   <br>
-  <code>Claude Code</code> · <code>Vita3K</code> · <code>xdelta</code> · <code>CPK tools</code>
+  <code>Claude&nbsp;Code</code> · <code>Vita3K</code> · <code>xdelta</code> · <code>CPK&nbsp;tools</code>
 </p>
 
 ### 📜 Courses

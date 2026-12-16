@@ -47,7 +47,7 @@ When I'm not building robots, I'm probably playing video games 🎮, modding con
 ### 🎨 Profiles I designed
 
 <p align="center">
-  <a href="https://spacehey.com/lilnoe"><img src="assets/cards/spacehey.png?v=3" alt="SpaceHey profile: MySpace-style page decorated around Griffith from Berserk, with my own HTML and CSS layout" width="410"></a>
+  <a href="https://spacehey.com/lilnoe"><img src="assets/cards/spacehey.png?v=4" alt="SpaceHey profile: MySpace-style page decorated around Griffith from Berserk, with my own HTML and CSS layout" width="410"></a>
   <a href="https://steamcommunity.com/id/liln0e/"><img src="assets/cards/steam_profile.png?v=3" alt="Steam profile: Junji Ito-themed profile with achievement art" width="410"></a>
 </p>
 

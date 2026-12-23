@@ -69,6 +69,7 @@ When I'm not building robots, I'm probably playing video games 🎮, modding con
 
 - ✍️ **Scientific writing** · USC Language Service, 2026 (25 h)
 - 🎤 **Effective digital presentations** · USC Language Service, 2026 (25 h)
+- 🗣️ **Communication skills: public speaking** · USC Language Service, 2026 (25 h)
 - 🌿 **Intro to Git and GitHub** workshop · CIXUG Free Software Office, at EPSE, 2023 (4 h)
 
 ### 🌍 Languages

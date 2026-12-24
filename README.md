@@ -20,7 +20,7 @@ When I'm not building robots, I'm probably playing video games 🎮, modding con
 
 - 📚 Studying machine learning, intelligent agents, industrial robotics, control theory and multi-robot systems, among others. Next come mobile, aerial and service robotics, computer vision, an internship and my bachelor's thesis.
 - 🧩 Improving [steam-sort-names](https://github.com/liln0e/steam-sort-names), my rules for keeping every Steam saga together and in order. It works as an agent skill for most AI assistants and can be used [for free or by hand](https://github.com/liln0e/steam-sort-names/blob/main/docs/free-and-manual.md); its Python CLI writes all the names into Steam in one go. Now on [v0.6.0](https://github.com/liln0e/steam-sort-names/releases/tag/v0.6.0), with 88 tests on Windows, macOS and Linux.
-- 🦇 Fan-translating the Japanese PS Vita *Diabolik Lovers* games into Spanish (Spain): [diabolik-lovers-vita-es](https://github.com/liln0e/diabolik-lovers-vita-es) ([website](https://liln0e.github.io/diabolik-lovers-vita-es/)). The second pre-release of the first game is out (text 96.8 %, UI 100 %), with my own launcher. AI (Claude) translates most of the text; I direct it, translate and review part, redo the images and test it.
+- 🦇 Fan-translating the Japanese PS Vita *Diabolik Lovers* games into Spanish (Spain): [diabolik-lovers-vita-es](https://github.com/liln0e/diabolik-lovers-vita-es) ([website](https://liln0e.github.io/diabolik-lovers-vita-es/)). The second pre-release of the first game is out (text 96.8 %, UI 100 %), with my own launcher. AI (Claude) translates most of the text; I direct it, translate and review part, direct and review the images, and test it.
 
 ---
 

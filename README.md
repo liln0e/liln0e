@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="liln0e · Robotics Engineering student at USC" width="100%">
+  <img src="assets/banner.svg?v=2" alt="liln0e · Robotics Engineering student at USC" width="100%">
 </p>
 
-### Hi, I'm liln0e 👾
+### Hi, I'm Noe 👾
 
 I'm studying **Robotics Engineering** at the University of Santiago de Compostela (USC), on the Lugo campus.
 

@@ -19,7 +19,7 @@ When I'm not building robots, I'm probably playing video games 🎮, modding con
 ### 🌱 Currently
 
 - 📚 **Studying** machine learning, intelligent agents, industrial robotics, control theory and multi-robot systems, among others.
-- 🦇 **Translating** the PS Vita *Diabolik Lovers* games into Spanish: [the first two are already playable](https://github.com/liln0e/diabolik-lovers-vita-es) as pre-releases and I'm working on the third. AI (Claude) translates most of the text from Japanese; I direct and review it.
+- 🦇 **Translating** the PS Vita *Diabolik Lovers* games into Spanish: [the first three are already playable](https://github.com/liln0e/diabolik-lovers-vita-es) as pre-releases, with three more to go. AI (Claude) translates most of the text from Japanese; I direct and review it.
 - 🧩 **Improving** [steam-sort-names](https://github.com/liln0e/steam-sort-names), which keeps every Steam saga together and in order. It works with most AI assistants or by hand.
 - 🎨 **Polishing** my [SpaceHey](https://gist.github.com/liln0e/a8795f5e3f476658590276e50197f8c9) and [AO3](https://gist.github.com/liln0e/00025ef50c6ceb60eee3596f74d21c39) designs, free for anyone to use.
 

@@ -18,9 +18,10 @@ When I'm not building robots, I'm probably playing video games 🎮, modding con
 
 ### 🌱 Currently
 
-- 📚 Studying machine learning, intelligent agents, industrial robotics, control theory and multi-robot systems, among others. Next come mobile, aerial and service robotics, computer vision, an internship and my bachelor's thesis.
-- 🧩 Improving [steam-sort-names](https://github.com/liln0e/steam-sort-names), my rules for keeping every Steam saga together and in order. It works as an agent skill for most AI assistants and can be used [for free or by hand](https://github.com/liln0e/steam-sort-names/blob/main/docs/free-and-manual.md); its Python CLI writes all the names into Steam in one go. Now on [v0.6.0](https://github.com/liln0e/steam-sort-names/releases/tag/v0.6.0), with 88 tests on Windows, macOS and Linux.
-- 🦇 Fan-translating the Japanese PS Vita *Diabolik Lovers* games into Spanish (Spain): [diabolik-lovers-vita-es](https://github.com/liln0e/diabolik-lovers-vita-es) ([website](https://liln0e.github.io/diabolik-lovers-vita-es/)). The second pre-release of the first game is out (text 96.8 %, UI 100 %), with my own launcher. AI (Claude) translates most of the text; I direct it, translate and review part, direct and review the images, and test it.
+- 📚 **Studying** machine learning, intelligent agents, industrial robotics, control theory and multi-robot systems, among others.
+- 🦇 **Translating** the PS Vita *Diabolik Lovers* games into Spanish: [the first two are already playable](https://github.com/liln0e/diabolik-lovers-vita-es) as pre-releases and I'm working on the third. AI (Claude) translates most of the text from Japanese; I direct and review it.
+- 🧩 **Improving** [steam-sort-names](https://github.com/liln0e/steam-sort-names), which keeps every Steam saga together and in order. It works with most AI assistants or by hand.
+- 🎨 **Polishing** my [SpaceHey](https://gist.github.com/liln0e/a8795f5e3f476658590276e50197f8c9) and [AO3](https://gist.github.com/liln0e/00025ef50c6ceb60eee3596f74d21c39) designs, free for anyone to use.
 
 ---
 

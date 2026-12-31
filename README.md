@@ -75,7 +75,7 @@ When I'm not building robots, I'm probably playing video games 🎮, modding con
 
 ### 🌍 Languages
 
-<p align="center">Spanish (native) · English (C1, EF SET 2023)</p>
+<p align="center">Spanish (native) · English (C1, <a href="https://cert.efset.org/tvrnSv">EF SET</a> 2023)</p>
 
 <p align="center">💜 If something I made was useful to you, you can <a href="https://github.com/sponsors/liln0e">support my work</a> from $1.</p>
 

@@ -19,7 +19,7 @@ When I'm not building robots, I'm probably playing video games 🎮, modding con
 ### 🌱 Currently
 
 - 📚 **Studying** machine learning, intelligent agents, industrial robotics, control theory and multi-robot systems, among others.
-- 🦇 **Translating** the PS Vita *Diabolik Lovers* games into Spanish: [the first three are already playable](https://github.com/liln0e/diabolik-lovers-vita-es) as pre-releases, with three more to go. AI (Claude) translates most of the text from Japanese; I direct and review it.
+- 🦇 **Translating** the [*Diabolik Lovers*](https://github.com/liln0e/diabolik-lovers-translations) games from Japanese into Spanish. The first three PS Vita games are already playable as pre-releases, with a launcher that installs them; three more to go, and then Nintendo Switch. AI (Claude) translates most of the text; I direct and review it.
 - 🧩 **Improving** [steam-sort-names](https://github.com/liln0e/steam-sort-names), which keeps every Steam saga together and in order. It works with most AI assistants or by hand.
 - 🎨 **Polishing** my [SpaceHey](https://gist.github.com/liln0e/a8795f5e3f476658590276e50197f8c9) and [AO3](https://gist.github.com/liln0e/00025ef50c6ceb60eee3596f74d21c39) designs, free for anyone to use.
 
@@ -40,7 +40,7 @@ When I'm not building robots, I'm probably playing video games 🎮, modding con
   <a href="https://github.com/liln0e/Pendulo_Invertido"><img src="assets/cards/pendulo_invertido.png?v=3" alt="Inverted Pendulum: Two-wheeled self-balancing robot" width="410"></a>
   <a href="https://github.com/liln0e/Cajineitor-3000"><img src="assets/cards/cajineitor_3000.png?v=3" alt="Cajineitor 3000: 6-DOF warehouse robot arm (kinematics)" width="410"></a>
   <a href="https://github.com/liln0e/steam-sort-names"><img src="assets/cards/steam_sort_names.png?v=4" alt="steam-sort-names: Keeps every Steam saga together and in order" width="410"></a>
-  <a href="https://github.com/liln0e/diabolik-lovers-vita-es"><img src="assets/cards/diabolik_lovers.png?v=3" alt="Diabolik Lovers ES: fan translation of the PS Vita games into Spanish, in progress. Screenshot of a dialogue with Ayato in Spanish" width="410"></a>
+  <a href="https://github.com/liln0e/diabolik-lovers-translations"><img src="assets/cards/diabolik_lovers.png?v=3" alt="Diabolik Lovers ES: fan translation of the PS Vita games into Spanish, in progress. Screenshot of a dialogue with Ayato in Spanish" width="410"></a>
 </p>
 
 ---

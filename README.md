@@ -2,7 +2,7 @@
   <img src="assets/banner.svg?v=2" alt="liln0e · Robotics Engineering student at USC" width="100%">
 </p>
 
-### Hi, I'm Noe 👾
+### Hi, I'm liln0e 👾
 
 I'm studying **Robotics Engineering** at the University of Santiago de Compostela (USC), on the Lugo campus.
 
@@ -40,7 +40,7 @@ When I'm not building robots, I'm probably playing video games 🎮, modding con
   <a href="https://github.com/liln0e/Pendulo_Invertido"><img src="assets/cards/pendulo_invertido.png?v=3" alt="Inverted Pendulum: Two-wheeled self-balancing robot" width="410"></a>
   <a href="https://github.com/liln0e/Cajineitor-3000"><img src="assets/cards/cajineitor_3000.png?v=3" alt="Cajineitor 3000: 6-DOF warehouse robot arm (kinematics)" width="410"></a>
   <a href="https://github.com/liln0e/steam-sort-names"><img src="assets/cards/steam_sort_names.png?v=4" alt="steam-sort-names: Keeps every Steam saga together and in order" width="410"></a>
-  <a href="https://github.com/liln0e/diabolik-lovers-translations"><img src="assets/cards/diabolik_lovers.png?v=4" alt="Diabolik Lovers ES: fan translations of the games into Spanish, with three PS Vita games playable. Screenshot of a Vandead Carnival dialogue with Ayato in Spanish" width="410"></a>
+  <a href="https://github.com/liln0e/diabolik-lovers-translations"><img src="assets/cards/diabolik_lovers.png?v=5" alt="Diabolik Lovers Translations: Japanese to Spanish fan translations, with patches and a launcher. Screenshot of a Vandead Carnival dialogue with Ayato in Spanish" width="410"></a>
 </p>
 
 ---
@@ -75,7 +75,7 @@ When I'm not building robots, I'm probably playing video games 🎮, modding con
 
 ### 🌍 Languages
 
-<p align="center">Spanish (native) · English (C1, <a href="https://cert.efset.org/tvrnSv">EF SET</a> 2023)</p>
+<p align="center">Spanish (native) · English (C1, EF SET 2023)</p>
 
 <p align="center">💜 If something I made was useful to you, you can <a href="https://github.com/sponsors/liln0e">support my work</a> from $1.</p>
 

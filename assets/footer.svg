@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="">
-  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#9d4edd"/><stop offset="1" stop-color="#f062a6"/></linearGradient></defs>
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#503031"/><stop offset="1" stop-color="#EEE1CF"/></linearGradient></defs>
   <path d="M0 40 C 200 90, 400 0, 600 40 S 1000 90, 1200 30 L1200 90 L0 90 Z" fill="url(#g)" opacity=".85"/>
   <path d="M0 60 C 250 20, 450 95, 650 55 S 1000 20, 1200 60 L1200 90 L0 90 Z" fill="url(#g)" opacity=".45"/>
+  <path d="M0 40 C 200 90, 400 0, 600 40 S 1000 90, 1200 30" fill="none" stroke="#9E975A" stroke-width="2.5"/>
+  <path d="M0 46 C 200 96, 400 6, 600 46 S 1000 96, 1200 36" fill="none" stroke="#9E975A" stroke-width="1" opacity=".7"/>
 </svg>

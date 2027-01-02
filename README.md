@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/banner.svg?v=2" alt="liln0e · Robotics Engineering student at USC" width="100%">
+  <img src="assets/banner.svg?v=3" alt="liln0e · Robotics Engineering student at USC" width="100%">
 </p>
 
-### Hi, I'm liln0e 👾
+### Hi, I'm liln0e
 
 I'm studying **Robotics Engineering** at the University of Santiago de Compostela (USC), on the Lugo campus.
 
@@ -12,51 +12,51 @@ In team projects I don't stick to a single role. Depending on what we need, I've
 
 I'm comfortable on both **Linux and Windows**, and I like getting my hands dirty with computers: updating BIOS and firmware, sorting out UEFI, Secure Boot and BitLocker issues, drivers and clean installs. I do it on my own PCs and whenever someone around me needs a hand.
 
-When I'm not building robots, I'm probably playing video games 🎮, modding consoles 🕹️ or fan-translating games into Spanish 🦇.
+When I'm not building robots, I'm probably playing video games, modding consoles or fan-translating games into Spanish.
 
 ---
 
-### 🌱 Currently
+### Currently
 
-- 📚 **Studying** machine learning, intelligent agents, industrial robotics, control theory and multi-robot systems, among others.
-- 🦇 **Translating** the [*Diabolik Lovers*](https://github.com/liln0e/diabolik-lovers-translations) games from Japanese into Spanish. The first three PS Vita games are already playable as pre-releases, with a launcher that installs them; three more to go, and then Nintendo Switch. AI (Claude) translates most of the text; I direct and review it.
-- 🧩 **Improving** [steam-sort-names](https://github.com/liln0e/steam-sort-names), which keeps every Steam saga together and in order. It works with most AI assistants or by hand.
-- 🎨 **Polishing** my [SpaceHey](https://gist.github.com/liln0e/a8795f5e3f476658590276e50197f8c9) and [AO3](https://gist.github.com/liln0e/00025ef50c6ceb60eee3596f74d21c39) designs, free for anyone to use.
+- **Studying** machine learning, intelligent agents, industrial robotics, control theory and multi-robot systems, among others.
+- **Translating** the [*Diabolik Lovers*](https://github.com/liln0e/diabolik-lovers-translations) games from Japanese into Spanish. The first three PS Vita games are already playable as pre-releases, with a launcher that installs them; three more to go, and then Nintendo Switch. AI (Claude) translates most of the text; I direct and review it.
+- **Improving** [steam-sort-names](https://github.com/liln0e/steam-sort-names), which keeps every Steam saga together and in order. It works with most AI assistants or by hand.
+- **Polishing** my [SpaceHey](https://gist.github.com/liln0e/a8795f5e3f476658590276e50197f8c9) and [AO3](https://gist.github.com/liln0e/00025ef50c6ceb60eee3596f74d21c39) designs, free for anyone to use.
 
 ---
 
-### 🎓 My degree
+### My degree
 
 <p align="center">
-  <img src="assets/degree.png?v=2" alt="Degree map: Robotics, AI and perception, control and automation, electronics and embedded systems, and foundations, with each subject marked as passed, this year or coming up" width="100%">
+  <img src="assets/degree.png?v=3" alt="Degree map: Robotics, AI and perception, control and automation, electronics and embedded systems, and foundations, with each subject marked as passed, this year or coming up" width="100%">
 </p>
 
 ---
 
-### 🤖 Projects
+### Projects
 
 <p align="center">
-  <a href="https://github.com/liln0e/Ctrl-Alt-Destroy"><img src="assets/cards/ctrl_alt_destroy.png?v=3" alt="Ctrl+Alt+Destroy: Sumo battlebot built as a team of three" width="410"></a>
-  <a href="https://github.com/liln0e/Pendulo_Invertido"><img src="assets/cards/pendulo_invertido.png?v=3" alt="Inverted Pendulum: Two-wheeled self-balancing robot" width="410"></a>
-  <a href="https://github.com/liln0e/Cajineitor-3000"><img src="assets/cards/cajineitor_3000.png?v=3" alt="Cajineitor 3000: 6-DOF warehouse robot arm (kinematics)" width="410"></a>
-  <a href="https://github.com/liln0e/steam-sort-names"><img src="assets/cards/steam_sort_names.png?v=4" alt="steam-sort-names: Keeps every Steam saga together and in order" width="410"></a>
-  <a href="https://github.com/liln0e/diabolik-lovers-translations"><img src="assets/cards/diabolik_lovers.png?v=5" alt="Diabolik Lovers Translations: Japanese to Spanish fan translations, with patches and a launcher. Screenshot of a Vandead Carnival dialogue with Ayato in Spanish" width="410"></a>
+  <a href="https://github.com/liln0e/Ctrl-Alt-Destroy"><img src="assets/cards/ctrl_alt_destroy.png?v=4" alt="Ctrl+Alt+Destroy: Sumo battlebot built as a team of three" width="410"></a>
+  <a href="https://github.com/liln0e/Pendulo_Invertido"><img src="assets/cards/pendulo_invertido.png?v=4" alt="Inverted Pendulum: Two-wheeled self-balancing robot" width="410"></a>
+  <a href="https://github.com/liln0e/Cajineitor-3000"><img src="assets/cards/cajineitor_3000.png?v=4" alt="Cajineitor 3000: 6-DOF warehouse robot arm (kinematics)" width="410"></a>
+  <a href="https://github.com/liln0e/steam-sort-names"><img src="assets/cards/steam_sort_names.png?v=5" alt="steam-sort-names: Keeps every Steam saga together and in order" width="410"></a>
+  <a href="https://github.com/liln0e/diabolik-lovers-translations"><img src="assets/cards/diabolik_lovers.png?v=6" alt="Diabolik Lovers Translations: Japanese to Spanish fan translations, with patches and a launcher. Screenshot of a Vandead Carnival dialogue with Ayato in Spanish" width="410"></a>
 </p>
 
 ---
 
-### 🎨 Profiles I designed
+### Profiles I designed
 
 <p align="center">
-  <a href="https://spacehey.com/lilnoe"><img src="assets/cards/spacehey.png?v=6" alt="SpaceHey profile: MySpace-style page decorated around Griffith from Berserk, with my own HTML and CSS layout" width="410"></a>
-  <a href="https://steamcommunity.com/id/liln0e/"><img src="assets/cards/steam_profile.png?v=3" alt="Steam profile: Junji Ito-themed profile with achievement art" width="410"></a>
+  <a href="https://spacehey.com/lilnoe"><img src="assets/cards/spacehey.png?v=7" alt="SpaceHey profile: MySpace-style page decorated around Griffith from Berserk, with my own HTML and CSS layout" width="410"></a>
+  <a href="https://steamcommunity.com/id/liln0e/"><img src="assets/cards/steam_profile.png?v=4" alt="Steam profile: Junji Ito-themed profile with achievement art" width="410"></a>
 </p>
 
 <p align="center">My small corner of web design: I lay these out myself, following the same aesthetic.<br>SpaceHey is a MySpace revival, and my page there is hand-written HTML and CSS for desktop and mobile.<br><a href="https://gist.github.com/liln0e/a8795f5e3f476658590276e50197f8c9">The code is free to use</a>, also as an <a href="https://gist.github.com/liln0e/00025ef50c6ceb60eee3596f74d21c39">AO3 skin</a>.</p>
 
 ---
 
-### 🛠️ Tools I've worked with
+### Tools I've worked with
 
 <p align="center">
   <code>C/C++&nbsp;(Arduino)</code> · <code>Python</code> · <code>ESP32</code> · <code>KiCad</code> · <code>Fusion&nbsp;360</code> · <code>URDF</code> · <code>ROS&nbsp;2</code> · <code>Docker</code> · <code>Git</code> · <code>GitHub&nbsp;Actions</code>
@@ -66,19 +66,19 @@ When I'm not building robots, I'm probably playing video games 🎮, modding con
   <code>Claude&nbsp;Code</code> · <code>Vita3K</code> · <code>xdelta</code> · <code>CPK&nbsp;tools</code>
 </p>
 
-### 📜 Courses
+### Courses
 
-- ✍️ **Scientific writing** · USC Language Service, 2026 (25 h)
-- 🎤 **Effective digital presentations** · USC Language Service, 2026 (25 h)
-- 🗣️ **Communication skills: public speaking** · USC Language Service, 2026 (25 h)
-- 🌿 **Intro to Git and GitHub** workshop · CIXUG Free Software Office, at EPSE, 2023 (4 h)
+- **Scientific writing** · USC Language Service, 2026 (25 h)
+- **Effective digital presentations** · USC Language Service, 2026 (25 h)
+- **Communication skills: public speaking** · USC Language Service, 2026 (25 h)
+- **Intro to Git and GitHub** workshop · CIXUG Free Software Office, at EPSE, 2023 (4 h)
 
-### 🌍 Languages
+### Languages
 
 <p align="center">Spanish (native) · English (C1, <a href="https://cert.efset.org/tvrnSv">EF SET</a> 2023)</p>
 
-<p align="center">💜 If something I made was useful to you, you can <a href="https://github.com/sponsors/liln0e">support my work</a> from $1.</p>
+<p align="center">If something I made was useful to you, you can <a href="https://github.com/sponsors/liln0e">support my work</a> from $1.</p>
 
 <p align="center">
-  <img src="assets/footer.svg" alt="" width="100%">
+  <img src="assets/footer.svg?v=2" alt="" width="100%">
 </p>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg?v=3" alt="liln0e · Robotics Engineering student at USC" width="100%">
+  <img src="assets/banner.svg?v=4" alt="liln0e · Robotics Engineering student at USC" width="100%">
 </p>
 
 ### Hi, I'm liln0e
